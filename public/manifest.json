@@ -1,0 +1,60 @@
+{
+  "name": "LingoFlow — İngilizce Öğrenme Stüdyosu",
+  "short_name": "LingoFlow",
+  "description": "Çevrimdışı çalışan, mobil öncelikli İngilizce kelime, zaman kipleri, paralel okuma ve telaffuz koçu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": ["education", "productivity", "books"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Kelime & Bağlam",
+      "short_name": "Kelime",
+      "description": "İngilizce kelime ara ve bağlam cümlelerini incele",
+      "url": "./?tab=word"
+    },
+    {
+      "name": "Zaman Kipleri Lab",
+      "short_name": "Zamanlar",
+      "description": "Fiil çekim matrisi ve dil yapıları",
+      "url": "./?tab=tense"
+    },
+    {
+      "name": "Paralel Okuma",
+      "short_name": "Okuma",
+      "description": "Cümle cümle paralel okuma stüdyosu",
+      "url": "./?tab=reading"
+    },
+    {
+      "name": "Telaffuz Koçu",
+      "short_name": "Konuşma",
+      "description": "Sesli telaffuz analizi ve pratik",
+      "url": "./?tab=pronunciation"
+    }
+  ]
+}
